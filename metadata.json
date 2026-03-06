@@ -1,0 +1,5 @@
+{
+  "name": "Générateur de Bon de Commande - Hôpital Mixte Tabia",
+  "description": "Application professionnelle pour la génération et l'exportation de bons de commande médicaux au format PDF.",
+  "requestFramePermissions": []
+}
